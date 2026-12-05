@@ -17,7 +17,7 @@ This repository provides agentic tools, skills, and the full legislative and jud
 ## Modules Overview
 - `skills/gta5rp-forum-navigation/`: XenForo 2.3 parser, hidden spoiler/quote expander, media extractor (Imgur, Yapx, YouTube, Google Docs/Sheets).
 - `skills/gta5rp-forum-documents/`: Court claim audit, SLA tracker (court code: 24h ruling, 72h/48h limitation, 14-day review), fee/passport checks, MetaGaming detector.
-- `skills/gta5rp-mirror-legislation/`: Complete Mirror legislation (35 laws/codes), OOC overrides, game mechanics.
+- `skills/gta5rp-mirror-legislation/`: Complete Mirror legislation (34 laws/codes), OOC overrides, game mechanics.
 
 ## Quick CLI Search (Zero Hallucination)
 Always verify article numbers and sanctions before answering:
@@ -33,8 +33,8 @@ python skills/gta5rp-mirror-legislation/scripts/search_mirror_law.py --ooc --que
 
 ## Key Server Rules & Conventions
 1. OOC server rules always override IC legislation in case of conflict.
-2. Cite only statutes from the local base. Art. 17.6 УК: lawful demand names the law and the offence (ПК 1.4), addressee unambiguous, repeated once with a warning (ПК 1.4.2), reasonable time (ПК 1.5; immediate if danger; liability only if the person could and deliberately did not comply), the officer proves lawfulness (ПК 1.4.1); failing a demand to stop an administrative offence is АК 5.2, not 17.6; refusing to remove a mask is 17.6 at once (note to АК 6.7). Art. 17.7 УК: ignoring the ticket for 20s (the article's own note).
-3. State employees on duty can only be detained for violent/felony crimes explicitly listed in art. 8 of Law on Law Enforcement Interaction (never on the spot for art. 15.1 / 15.6).
+2. Cite only statutes from the local base. Art. 17.6 УК: lawful demand (ПК 1.4), addressee unambiguous, repeated once with a warning (ПК 1.4.2), reasonable time (ПК 1.5; immediate if danger; liability only if the person could and deliberately did not comply), the officer proves lawfulness (ПК 1.4.1); failing a demand to stop an administrative offence is АК 5.2, not 17.6; refusing to remove a mask is 17.6 at once (note to АК 6.7). Art. 17.7 УК: ignoring the ticket for 20s (the article's own note).
+3. State employees on duty can be detained only on the grounds of art. 8.1 of the Law on Interaction of State Structures (AS/ASC/PTD warrant, court act, threat to life, especially grave crime marked *** / ****, lawful demand of an authorised official, trespass on a protected area, database flag); art. 15.1 / 15.6 alone are not grounds.
 4. Only DB (LSPD/LSSD) and CID (FIB) may write raid case files. Only MP (NG) may patrol for deserters.
 5. In-game mechanics: Handcuffs (`X`), Escort (`Z`), WANTED tag in Green Zones without mask, SP secret identity, 180° bodycam from 24/7, virtual parking protection.
 
