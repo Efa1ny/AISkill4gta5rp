@@ -194,3 +194,31 @@ R.Arthas
 • Изменения в Процессуальный кодекс (https://docs.google.com/document/d/1VN9xLpQGlawJ6WfsyupLlwnuVF5LXqE3L7wrsRC-c2Q)
 
 Применены как «Было/Стало».
+
+|
+
+Изменения в Законодательной Базе от 04.12.2026
+
+• Изменение в Процессуальный кодекс (https://docs.google.com/document/d/16yoqfa-yNBumPt-IN8Mm_iXyE5U3gNK5McC6MpWaQm8)
+
+• Новый закон о ЗОТ (https://docs.google.com/document/d/1HaMpCaXZzA94oqMfF2XNYvcoLu5YPkxfS7h-4tXyxpY)
+
+• Изменения в закон о Взаимодействии Государственных Служащих (https://docs.google.com/document/d/1g9ILci2gVj0wg5WfOJbw_VQNZuJLgkWEIz4e2kCY_8E)
+
+• Изменения в Уголовный Кодекс (https://docs.google.com/document/d/1jFXC4U9tmdvVzFhyMtxeM74Zj4NQAyUBAjpZFULOnGQ)
+
+• Новый закон о пенитенциарных учреждениях (https://docs.google.com/document/d/1npvGOMrOPdoJ6g1t_CCCRAd70ys8R8ulCC9PPnMdZlE)
+
+• Изменения в закон о Департаменте Юстиции (https://docs.google.com/document/d/1vLL6mFXPw_GZiMkN34zRstn-5_9iGD-oJgQnl_hcdGA)
+
+• Изменения в закон о взаимодействии государственных структур (https://docs.google.com/document/d/12KLHKvuqWzwfes0F_lUkv0vdFVwMPRJ4y-Dmuy7cR5A)
+
+• Изменения в Процессуальный кодекс (https://docs.google.com/document/d/1Yp0PZ-SCHcC5oHR9DuyufejLU3j85fsjo6lOcVzqR_U)
+
+• Изменения в закон о правительстве (https://docs.google.com/document/d/1XZPLlz5n8wEvrD74v602AXDPmjQdUf0V)
+
+• Изменения в Судебный кодекс (https://docs.google.com/document/d/1Z2FBo8J9xrfEvInCFe9G1Z79GPNb4eZMEPHSFVjg_GU)
+
+Закон о SASPA утрачивает силу (удалён из базы).
+
+Новые законы о ЗОТ и о пенитенциарных учреждениях заменили прежние тексты целиком, остальные акты применены как «Было/Стало».
