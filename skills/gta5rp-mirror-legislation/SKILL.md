@@ -46,6 +46,7 @@ description: 'Экспертная законодательная база, OOC-
 - **ТК (Трудовой кодекс)**: `references/laws/labor_code.md`
 - **ЗОТ (Закрытые и охраняемые территории)**: `references/laws/closed_and_protected_areas.md`
 - **Взаимодействие силовых структур (ст. 8 задержания госников)**: `references/laws/law_enforcement_interaction.md`
+- **Правоприменительная практика Пленума ВС и толкования (обязательны, ст. 35.13 СК)**: `references/practices/` (видеофиксация; законное требование и ст. 5.2 АК; толкования «должностное лицо» и «общественное место» — проекты)
 - **OOC-правила сервера Mirror**: `references/laws/ooc_rules_mirror.md`
 - **Индекс НПА** (алиасы, редакции, число статей; тексты — только в md): `references/laws/laws_index.json`
 
