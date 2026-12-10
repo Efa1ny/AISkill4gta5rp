@@ -1,7 +1,7 @@
 {
   "server": "Mirror",
   "section": "2181",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-10",
   "laws": {
     "constitution": {
       "thread_id": 3423983,
@@ -31,9 +31,9 @@
     },
     "procedure_code": {
       "thread_id": 3424266,
-      "title": "Процессуальный Кодекс (Редакция от 04.12.2026)",
+      "title": "Процессуальный Кодекс (Редакция от 10.12.2026)",
       "filename": "procedure_code.md",
-      "edition_date": "04.12.2026",
+      "edition_date": "10.12.2026",
       "aliases": [
         "пк",
         "пк са",
@@ -44,22 +44,22 @@
     },
     "court_code": {
       "thread_id": 3424313,
-      "title": "Судебный кодекс (Редакция от 04.12.2026)",
+      "title": "Судебный кодекс (Редакция от 10.12.2026)",
       "filename": "court_code.md",
-      "edition_date": "04.12.2026",
+      "edition_date": "10.12.2026",
       "aliases": [
         "ск",
         "ск са",
         "судебный кодекс",
         "судебный"
       ],
-      "articles_count": 348
+      "articles_count": 349
     },
     "administrative_code": {
       "thread_id": 3424267,
-      "title": "Административный Кодекс (Редакция от 14.11.2026)",
+      "title": "Административный Кодекс (Редакция от 10.12.2026)",
       "filename": "administrative_code.md",
-      "edition_date": "14.11.2026",
+      "edition_date": "10.12.2026",
       "aliases": [
         "ак",
         "ак са",
@@ -96,16 +96,16 @@
     },
     "ethics_code": {
       "thread_id": 3423981,
-      "title": "Этический Кодекс (Редакция от 01.10.2026)",
+      "title": "Этический Кодекс (Редакция от 10.12.2026)",
       "filename": "ethics_code.md",
-      "edition_date": "01.10.2026",
+      "edition_date": "10.12.2026",
       "aliases": [
         "эк",
         "эк са",
         "этический кодекс",
         "этический"
       ],
-      "articles_count": 33
+      "articles_count": 41
     },
     "warrant_system": {
       "thread_id": 3423979,
@@ -162,22 +162,22 @@
     },
     "state_officials_status": {
       "thread_id": 3423960,
-      "title": "Закон о правовом статусе государственных служащих (Редакция от 27.11.2026)",
+      "title": "Закон о правовом статусе государственных служащих (Редакция от 10.12.2026)",
       "filename": "state_officials_status.md",
-      "edition_date": "27.11.2026",
+      "edition_date": "10.12.2026",
       "aliases": [
         "статус",
         "неприкосновенность",
         "госслужащие",
         "иммунитет"
       ],
-      "articles_count": 36
+      "articles_count": 43
     },
     "law_enforcement_interaction": {
       "thread_id": 3423973,
-      "title": "Закон о взаимодействии государственных структур (Редакция от 04.12.2026)",
+      "title": "Закон о взаимодействии государственных структур (Редакция от 10.12.2026)",
       "filename": "law_enforcement_interaction.md",
-      "edition_date": "04.12.2026",
+      "edition_date": "10.12.2026",
       "aliases": [
         "взаимодействие",
         "взаимодействие силовых",
@@ -186,7 +186,7 @@
         "взаимодействии государственных структур",
         "закон о взаимодействии государственных структур"
       ],
-      "articles_count": 16
+      "articles_count": 20
     },
     "state_secrets": {
       "thread_id": 3423959,
@@ -350,9 +350,9 @@
     },
     "special_regimes": {
       "thread_id": 3423968,
-      "title": "Закон об особых режимах и положениях (Редакция от 23.11.2026)",
+      "title": "Закон об особых режимах и положениях (Редакция от 10.12.2026)",
       "filename": "special_regimes.md",
-      "edition_date": "23.11.2026",
+      "edition_date": "10.12.2026",
       "aliases": [
         "чп",
         "вп",

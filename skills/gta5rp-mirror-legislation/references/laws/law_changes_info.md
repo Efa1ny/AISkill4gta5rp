@@ -222,3 +222,22 @@ R.Arthas
 Закон о SASPA утрачивает силу (удалён из базы).
 
 Новые законы о ЗОТ и о пенитенциарных учреждениях заменили прежние тексты целиком, остальные акты применены как «Было/Стало».
+
+
+Изменения в Законодательной Базе от 10.12.2026
+
+• Новый Этический кодекс (https://docs.google.com/document/d/1e6MEqtzZZbWjgdGk8u3MpjrNMUQY7EeGtd3gtIHju5E)
+
+• Изменения в Административный кодекс (https://docs.google.com/document/d/1pt7gJ2ziq_Gj7AvRsjXNIp6_lihiOPGJy_UgA0EZcL4) — ст. 6.1 утратила силу
+
+• Изменения в закон о взаимодействии государственных структур (https://docs.google.com/document/d/1WMO1wVqEjOm4PckXvfsTPsg9d7-iVhOiou0D1E0Oz6o) — глава VI «Радиообмен»
+
+• Изменения в закон об особых режимах и положениях (https://docs.google.com/document/d/1hsT6es2NHrnhvWAUelgVK2_YCgot6B3kdhFSyzWbZzQ)
+
+• Изменения в Судебный кодекс (https://docs.google.com/document/d/1z_V6oulO4VEvwXr1f2_zydoaS0VP6kb-7o9WpX_ZdQE) — глава 23, USMS
+
+• Изменения в Процессуальный кодекс (https://docs.google.com/document/d/1K4k0XJvukaVc2-tS-mf9Afc4f0FgYRTVWYBGM2GpZPQ)
+
+• Изменения в закон о правовом статусе государственных служащих (https://docs.google.com/document/d/1j8xTHOpix7o4IK_rsmpsKZwft8bdWsF7VTCMkhdI1HQ)
+
+Правоприменительная практика и толкования добавлены в `references/practices/`.
