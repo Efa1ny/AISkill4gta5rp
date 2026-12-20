@@ -241,3 +241,30 @@ R.Arthas
 • Изменения в закон о правовом статусе государственных служащих (https://docs.google.com/document/d/1j8xTHOpix7o4IK_rsmpsKZwft8bdWsF7VTCMkhdI1HQ)
 
 Правоприменительная практика и толкования добавлены в `references/practices/`.
+
+
+Изменения в Законодательной Базе от 20.12.2026
+
+• Закон о Здравоохранении (https://docs.google.com/document/d/1pcbTHSuL4N_Q-DN1jXuiGF5mki76uNxhDbyoCO2UGRY) — новый закон; Закон об EMS и Положение о медицинских проверках утратили силу (удалены из базы)
+
+• Изменения в закон о ЗОТ (https://docs.google.com/document/d/1awSWnhRVFJA5svGpafv2lrsJNucP4bCd0RlC4wjL-4s)
+
+• Изменения в закон о пенитенциарных учреждениях (https://docs.google.com/document/d/1EGnjI-6eJGdjdm6OXPp9kryO4-D9beZLTwL_fRYj21o)
+
+• Изменения в Процессуальный кодекс (https://docs.google.com/document/d/1d5FCRgN2nLRDtFDt48Hov00rQtT1rAsAvp13G-jV4jQ) — законное требование (ст. 1.4–1.5), изъятие (гл. 7)
+
+• Изменения в Судебный кодекс (https://docs.google.com/document/d/1twT3RUJVu3TLpHyZMKSVHPf8h2BNBsyHGVqNQPJbRJo) — Заместитель Председателя ВС, конституционное судопроизводство, глава 36
+
+• Изменения в Уголовный кодекс (https://docs.google.com/document/d/124fyteTVxuuQkFQOh6B310P9xUBg32RNZnGF6QsZizM)
+
+• Изменения в закон о USSS (https://docs.google.com/document/d/1wb4CcAt4JCqGigF_ub0gaeuA21vXqxu7lo4i_mLpO4g)
+
+• Изменения в закон о региональных правоохранительных органах (https://docs.google.com/document/d/1FwHOOZick9MrFGO2NgYKtpCg13efO0SnsXwRWHe-i7w)
+
+• Изменение в закон о Документообороте (https://docs.google.com/document/d/1ZZq_x54Cw6gNsMOD_ocQM74j2Uv5rXRJRwZUxLcCRks)
+
+• Изменения в Трудовой кодекс (https://docs.google.com/document/d/1nHTtBbexVCYy9sm4TejSjR3R2Ao8QGrwERbOY9S9hO8)
+
+• Изменения в Конституцию (https://docs.google.com/document/d/1uaHJTrnzmR8x1FLNj2dm2GKhFuOpsFjNgwKFHlktabI)
+
+• Изменения в закон о Департаменте Юстиции (https://docs.google.com/document/d/1jHsdVx7osFL4olA7x1T2qQoX1IGw4awmeYrUGEphxnw)
