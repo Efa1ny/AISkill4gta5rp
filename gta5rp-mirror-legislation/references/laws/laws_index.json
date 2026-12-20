@@ -1,26 +1,26 @@
 {
   "server": "Mirror",
   "section": "2181",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-20",
   "laws": {
     "constitution": {
       "thread_id": 3423983,
-      "title": "Конституция Штата (Редакция от 22.11.2026)",
+      "title": "Конституция Штата (Редакция от 20.12.2026)",
       "filename": "constitution.md",
-      "edition_date": "22.11.2026",
+      "edition_date": "20.12.2026",
       "aliases": [
         "конституция",
         "конституция са",
         "к са",
         "к"
       ],
-      "articles_count": 162
+      "articles_count": 163
     },
     "criminal_code": {
       "thread_id": 3424268,
-      "title": "Уголовный Кодекс (Редакция от 04.12.2026)",
+      "title": "Уголовный Кодекс (Редакция от 20.12.2026)",
       "filename": "criminal_code.md",
-      "edition_date": "04.12.2026",
+      "edition_date": "20.12.2026",
       "aliases": [
         "ук",
         "ук са",
@@ -31,29 +31,29 @@
     },
     "procedure_code": {
       "thread_id": 3424266,
-      "title": "Процессуальный Кодекс (Редакция от 10.12.2026)",
+      "title": "Процессуальный Кодекс (Редакция от 20.12.2026)",
       "filename": "procedure_code.md",
-      "edition_date": "10.12.2026",
+      "edition_date": "20.12.2026",
       "aliases": [
         "пк",
         "пк са",
         "процессуальный кодекс",
         "процессуальный"
       ],
-      "articles_count": 125
+      "articles_count": 126
     },
     "court_code": {
       "thread_id": 3424313,
-      "title": "Судебный кодекс (Редакция от 10.12.2026)",
+      "title": "Судебный кодекс (Редакция от 20.12.2026)",
       "filename": "court_code.md",
-      "edition_date": "10.12.2026",
+      "edition_date": "20.12.2026",
       "aliases": [
         "ск",
         "ск са",
         "судебный кодекс",
         "судебный"
       ],
-      "articles_count": 349
+      "articles_count": 357
     },
     "administrative_code": {
       "thread_id": 3424267,
@@ -83,9 +83,9 @@
     },
     "labor_code": {
       "thread_id": 3423982,
-      "title": "Трудовой Кодекс (Редакция от 23.11.2026)",
+      "title": "Трудовой Кодекс (Редакция от 20.12.2026)",
       "filename": "labor_code.md",
-      "edition_date": "23.11.2026",
+      "edition_date": "20.12.2026",
       "aliases": [
         "тк",
         "тк са",
@@ -122,16 +122,16 @@
     },
     "closed_and_protected_areas": {
       "thread_id": 3423971,
-      "title": "Закон о закрытых и охраняемых территориях (Редакция от 04.12.2026)",
+      "title": "Закон о закрытых и охраняемых территориях (Редакция от 20.12.2026)",
       "filename": "closed_and_protected_areas.md",
-      "edition_date": "04.12.2026",
+      "edition_date": "20.12.2026",
       "aliases": [
         "зот",
         "закон о зот",
         "закрытые территории",
         "охраняемые территории"
       ],
-      "articles_count": 74
+      "articles_count": 75
     },
     "fib": {
       "thread_id": 3423972,
@@ -149,9 +149,9 @@
     },
     "secret_service_usss": {
       "thread_id": 3423962,
-      "title": "Закон о United States Secret Service (Редакция от 22.11.2026)",
+      "title": "Закон о United States Secret Service (Редакция от 20.12.2026)",
       "filename": "secret_service_usss.md",
-      "edition_date": "22.11.2026",
+      "edition_date": "20.12.2026",
       "aliases": [
         "usss",
         "юссс",
@@ -216,9 +216,9 @@
     },
     "penitentiary_institutions": {
       "thread_id": 3423964,
-      "title": "Закон о пенитенциарных учреждениях (Редакция от 04.12.2026)",
+      "title": "Закон о пенитенциарных учреждениях (Редакция от 20.12.2026)",
       "filename": "penitentiary_institutions.md",
-      "edition_date": "04.12.2026",
+      "edition_date": "20.12.2026",
       "aliases": [
         "пенитенциарные",
         "кпз",
@@ -229,9 +229,9 @@
     },
     "justice_department_and_prosecution": {
       "thread_id": 3423969,
-      "title": "Закон о Департаменте Юстиций (Редакция от 04.12.2026)",
+      "title": "Закон о Департаменте Юстиций (Редакция от 20.12.2026)",
       "filename": "justice_department_and_prosecution.md",
-      "edition_date": "04.12.2026",
+      "edition_date": "20.12.2026",
       "aliases": [
         "прокуратура",
         "минюст",
@@ -242,9 +242,9 @@
     },
     "regional_law_enforcement_lspd_lssd": {
       "thread_id": 3423974,
-      "title": "Закон о региональных правоохранительных органах (Редакция от 06.09.2026)",
+      "title": "Закон о региональных правоохранительных органах (Редакция от 20.12.2026)",
       "filename": "regional_law_enforcement_lspd_lssd.md",
-      "edition_date": "06.09.2026",
+      "edition_date": "20.12.2026",
       "aliases": [
         "региональные",
         "полиция",
@@ -268,20 +268,6 @@
         "форт занкудо"
       ],
       "articles_count": 19
-    },
-    "ems": {
-      "thread_id": 3423976,
-      "title": "Закон о Emergency Medical Service (Редакция от 23.11.2026)",
-      "filename": "ems.md",
-      "edition_date": "23.11.2026",
-      "aliases": [
-        "емс",
-        "ems",
-        "медики",
-        "больница",
-        "врачи"
-      ],
-      "articles_count": 30
     },
     "bar_association": {
       "thread_id": 3423966,
@@ -309,9 +295,9 @@
     },
     "document_flow": {
       "thread_id": 3425164,
-      "title": "Закон о документообороте (Редакция от 14.11.2026)",
+      "title": "Закон о документообороте (Редакция от 20.12.2026)",
       "filename": "document_flow.md",
-      "edition_date": "14.11.2026",
+      "edition_date": "20.12.2026",
       "aliases": [
         "документооборот",
         "делопроизводство"
@@ -327,16 +313,6 @@
         "законодательная инициатива"
       ],
       "articles_count": 31
-    },
-    "medical_inspections": {
-      "thread_id": 3423978,
-      "title": "Положение о медицинских проверках государственных организаций (Редакция от 23.11.2026)",
-      "filename": "medical_inspections.md",
-      "edition_date": "23.11.2026",
-      "aliases": [
-        "медицинские проверки"
-      ],
-      "articles_count": 59
     },
     "prosecution_inspections": {
       "thread_id": 3423961,
@@ -431,6 +407,25 @@
         "поправки"
       ],
       "articles_count": 0
+    },
+    "health_care": {
+      "thread_id": null,
+      "title": "Закон о Здравоохранении (Редакция от 20.12.2026)",
+      "filename": "health_care.md",
+      "aliases": [
+        "здравоохранение",
+        "закон о здравоохранении",
+        "ems",
+        "емс",
+        "медики",
+        "больница",
+        "врачи",
+        "медицинские проверки",
+        "мед проверки",
+        "медосмотр"
+      ],
+      "edition_date": "20.12.2026",
+      "articles_count": 93
     }
   }
 }
