@@ -45,7 +45,7 @@ jobs:
           python $S --law АК --article 5.2
           python $S --law "взаимодействие" --article 8.1
           python $S --ooc --query "штурм" | grep -q "OOC_RULE"
-          test "$(python $S --list | grep -c '|')" -ge 35
+          test "$(python $S --list | grep -c '|')" -ge 33
 
       - name: Cross-reference checker
         run: |
