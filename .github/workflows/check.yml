@@ -17,10 +17,7 @@ jobs:
           python-version: "3.12"
 
       - name: Compile scripts
-        run: python -m compileall -q skills scripts gta5rp-*
-
-      - name: Generated copies match skills/ and commands/
-        run: python scripts/sync_copies.py --check
+        run: python -m compileall -q skills
 
       - name: Law index matches references/laws/*.md
         run: python skills/gta5rp-mirror-legislation/scripts/build_laws_index.py --check
@@ -32,7 +29,24 @@ jobs:
           echo "plugin.json=$a .claude-plugin/plugin.json=$b"
           test "$a" = "$b"
 
-      - name: Key articles resolve (CLAUDE.md)
+      - name: Skills and marketplaces are well-formed
+        run: |
+          python - <<'EOF'
+          import json, pathlib, re
+          for p in ("plugin.json", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json", ".agents/plugins/marketplace.json"):
+              json.loads(pathlib.Path(p).read_text(encoding="utf-8"))
+          skills = sorted(pathlib.Path("skills").iterdir())
+          assert len(skills) == 9, skills
+          for d in skills:
+              text = (d / "SKILL.md").read_text(encoding="utf-8")
+              name, desc = re.match(r"---\nname: (\S+)\ndescription: (.+)\n---\n", text).groups()
+              assert name == d.name and len(desc) <= 1024, d
+              assert "$ARGUMENTS" not in text, d
+              for ref in re.findall(r"`((?:\.\./|references/|scripts/)[\w./-]+\.(?:md|py))`", text):
+                  assert (d / ref).exists(), f"{d}: {ref}"
+          EOF
+
+      - name: Key articles resolve
         run: |
           S=skills/gta5rp-mirror-legislation/scripts/search_mirror_law.py
           python $S --law УК --article 15.5 | grep -q "Халатность"
@@ -45,18 +59,25 @@ jobs:
           python $S --law АК --article 5.2
           python $S --law "взаимодействие" --article 8.1
           python $S --ooc --query "штурм" | grep -q "OOC_RULE"
+          python $S --law ПК --article 16.2 | grep -q "3\."
+          python $S --law взаимодействие --article 8.1 | grep -q "ссылаются.*ПК 5.1.1"
+          python $S --query "обыска транспортных средств" | grep -q "7\.2"
+          if python $S --law УК --article 99.9; then exit 1; fi
           test "$(python $S --list | grep -c '|')" -ge 33
 
       - name: Cross-reference checker
         run: |
           D=skills/gta5rp-mirror-legislation/scripts
           python $D/check_law_refs.py
+          python $D/check_law_refs.py --docs
           python -c "
           import sys; sys.path.insert(0, '$D')
           from check_law_refs import REF_RE
           m = REF_RE.search('согласно статьями 37.6 и 37.8 настоящего Кодекса')
           assert m and m['nums'] == '37.6 и 37.8', m
           assert REF_RE.search('ст. 17.6 УК')['target'] == 'УК'
+          from check_law_refs import DOC_REF_RE
+          assert DOC_REF_RE.search('СК 19.2 (п. 7), 20.5')['nums'] == '19.2 (п. 7), 20.5'
           "
 
       - name: Forum login page is reported, not parsed as empty thread
