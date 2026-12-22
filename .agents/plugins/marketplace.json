@@ -1,0 +1,21 @@
+{
+  "name": "efa1ny-gta5rp",
+  "interface": {
+    "displayName": "GTA 5 RP Mirror"
+  },
+  "plugins": [
+    {
+      "name": "gta5rp-suite",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Efa1ny/AISkill4gta5rp.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

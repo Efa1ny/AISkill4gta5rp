@@ -161,6 +161,8 @@ def classify_post_act(post_number: int, text: str, author_role: str | None) -> s
     low = text.casefold()
     if post_number == 1:
         return "Первичное заявление / Основной документ (Пост #1)"
+    if re.search(r"определени[ея]\s+о\s+возвращении", low):
+        return "Определение о возвращении заявления"
     if "о принятии искового заявления" in low or "принять к производству" in low:
         if "назначить судебное заседание" in low:
             return "Определение о принятии иска и назначении судебного заседания"
@@ -286,7 +288,8 @@ def analyze_thread(thread) -> DocumentAnalysisResult:
             if edit_dt and second_dt and edit_dt > second_dt:
                 edited_after_reply = True
                 notes.append(
-                    f"ВНИМАНИЕ: Пост #1 редактировался ({first_post.last_edited_at}) ПОСЛЕ публикации Поста #2 ({thread.posts[1].published_at})!"
+                    f"ВНИМАНИЕ: Пост #1 редактировался ({first_post.last_edited_at}) ПОСЛЕ публикации Поста #2 ({thread.posts[1].published_at}). "
+                    "Без ходатайства это основание для возвращения (СК 20.5.1 п. 1)."
                 )
 
         if doc_type.startswith("lawsuit"):

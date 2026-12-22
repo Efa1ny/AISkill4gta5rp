@@ -81,6 +81,19 @@ def split_law_file(raw: str) -> tuple[str, str]:
     return (head, body) if sep else (head, raw)
 
 
+def structure_errors(body: str) -> list[str]:
+    """Следы неудачного слияния поправок: пункт «N.» оторван от своей статьи и стоит сразу после «Глава N»,
+    а сама статья обрывается на двоеточии. Для кодексов с нумерацией статей N.M."""
+    errors = [f"ст. {num} обрывается на двоеточии" for num, art in parse_articles(body).items()
+              if art["text"].endswith(":")]
+    lines = [line.strip() for line in body.split("\n") if line.strip()]
+    for head, first in zip(lines, lines[1:]):
+        m = re.match(r"Глава (\d+)\b", head)
+        if m and re.match(rf"{m[1]}\.\s", first):
+            errors.append(f"«{head[:40]}»: оторванный пункт «{first[:50]}…»")
+    return errors
+
+
 def load_articles(meta: dict) -> dict[str, dict]:
     """Статьи закона из его md-файла (тексты в индексе не хранятся)."""
     path = LAWS_DIR / meta["filename"]
@@ -95,6 +108,7 @@ def main(argv: list[str] | None = None) -> int:
     old_index = json.loads(old_text)
     index = json.loads(old_text)
     stale = []
+    broken = []
     for slug, meta in index["laws"].items():
         path = LAWS_DIR / meta["filename"]
         if not path.exists():
@@ -103,6 +117,7 @@ def main(argv: list[str] | None = None) -> int:
             continue
         raw = path.read_text(encoding="utf-8")
         head, body = split_law_file(raw)
+        broken += [f"{slug}: {e}" for e in structure_errors(body)]
         title_m = HEADER_RE.search(head)
         if title_m:
             meta["title"] = title_m.group(1)
@@ -119,7 +134,11 @@ def main(argv: list[str] | None = None) -> int:
         if not check:
             print(f"{slug:<36} {meta['articles_count']:>4}  {meta.get('edition_date') or '-'}")
 
+    if broken:
+        print("Повреждена структура закона (сверь с форумом):\n  " + "\n  ".join(broken))
     if check:
+        if broken:
+            return 1
         if stale:
             print("Индекс устарел (запусти python build_laws_index.py):\n  " + "\n  ".join(stale))
             return 1

@@ -1,13 +1,37 @@
 {
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "gta5rp-suite",
-  "displayName": "GTA 5 RP Suite: Форум, Документы и Законодательство Mirror",
-  "version": "1.3.6",
-  "description": "Комплексный плагин для работы с GTA 5 RP: навигация по форуму XenForo 2.3, юридический аудит исков/документов и полная законодательная база сервера Mirror (33 кодекса и закона, OOC-правила и игровые механики).",
-  "author": "Efa1ny",
-  "suggestedPrompts": [
-    "/mirror-law квалифицировать задержание сотрудника и проверить статьи УК/ПК",
-    "/mirror-law проверить законность требования сотрудника по ст. 1.4.1 ПК и квалификацию по ст. 17.6 УК или 5.2 АК",
-    "/mirror-law помочь составить исковое заявление в Верховный суд Mirror",
-    "/mirror-review СК гл. 20 — коллизии, пробелы и проект поправок"
-  ]
+  "version": "2.0.0",
+  "description": "Юрист сервера GTA 5 RP Mirror: законы штата с офлайн-поиском, практика Пленума, методика правового анализа, проверка исков и чтение тем форума.",
+  "author": {
+    "name": "Efa1ny",
+    "url": "https://github.com/Efa1ny"
+  },
+  "homepage": "https://github.com/Efa1ny/AISkill4gta5rp",
+  "repository": "https://github.com/Efa1ny/AISkill4gta5rp",
+  "keywords": [
+    "gta5rp",
+    "mirror",
+    "law",
+    "roleplay"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "GTA 5 RP Mirror: юрист",
+        "shortDescription": "Законы Mirror, разбор ситуаций, проверка исков",
+        "longDescription": "Юрист сервера GTA 5 RP Mirror: законы штата с офлайн-поиском, практика Пленума, методика правового анализа, проверка исков и чтение тем форума.",
+        "developerName": "Efa1ny",
+        "category": "Productivity",
+        "capabilities": [
+          "Read"
+        ],
+        "defaultPrompt": [
+          "Меня задержали и обыскали машину без ориентировки. Это законно?",
+          "Проверь мой иск перед подачей в Окружной суд",
+          "Найди слабые места в главе 20 Судебного кодекса"
+        ]
+      }
+    }
+  }
 }

@@ -7,7 +7,6 @@
   3. пересобрать laws_index.json (build_laws_index.py);
   4. поднять patch-версию в plugin.json и .claude-plugin/plugin.json (без этого маркетплейс
      Claude Code не увидит обновление);
-  5. обновить копии модулей (scripts/sync_copies.py в корне репозитория).
 Дальше вручную: просмотреть `git diff`, закоммитить и запушить в main. Пользователи Claude Code
 с включённым автообновлением маркетплейса получат базу сами, остальные — переустановкой с GitHub.
 
@@ -34,7 +33,6 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 BASE_DIR = SCRIPTS_DIR.parent
 LAWS_DIR = BASE_DIR / "references" / "laws"
 INDEX_PATH = LAWS_DIR / "laws_index.json"
-# корень репозитория: скрипт лежит и в skills/<модуль>/, и в копии <модуль>/ в корне
 REPO_ROOT = next((p for p in BASE_DIR.parents if (p / ".claude-plugin").is_dir()), BASE_DIR.parent.parent)
 sys.path.insert(0, str(BASE_DIR.parent / "gta5rp-forum-navigation" / "scripts"))
 sys.path.insert(0, str(SCRIPTS_DIR))
@@ -157,12 +155,9 @@ def main(argv: list[str] | None = None) -> int:
     if changed:
         print("\nПересборка laws_index.json:")
         build_laws_index.main()
-        version = bump_patch_version()  # до sync_copies не нужно: манифесты лежат в корне, а не в модулях
+        version = bump_patch_version()
         if version:
             print(f"Версия плагина: {version}")
-        sys.path.insert(0, str(REPO_ROOT / "scripts"))
-        import sync_copies
-        sync_copies.main([])
 
     print(f"\nИзменено: {len(changed)}. Без изменений: {len(laws if not args.only else args.only) - len(changed) - len(failed)}. Ошибок: {len(failed)}.")
     for f in failed:
