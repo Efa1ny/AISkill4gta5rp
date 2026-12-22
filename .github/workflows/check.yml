@@ -59,7 +59,7 @@ jobs:
           python $S --law АК --article 5.2
           python $S --law "взаимодействие" --article 8.1
           python $S --ooc --query "штурм" | grep -q "OOC_RULE"
-          python $S --law ПК --article 16.2 | grep -q "3\."
+          python $S --law ПК --article 16.2 | grep -q "2\. На основании ордера AS"
           python $S --law взаимодействие --article 8.1 | grep -q "ссылаются.*ПК 5.1.1"
           python $S --query "обыска транспортных средств" | grep -q "7\.2"
           if python $S --law УК --article 99.9; then exit 1; fi
